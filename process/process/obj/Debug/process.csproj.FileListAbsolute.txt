@@ -1,0 +1,11 @@
+C:\Users\влад\Source\Repos\process\process\bin\Debug\process.exe.config
+C:\Users\влад\Source\Repos\process\process\bin\Debug\process.exe
+C:\Users\влад\Source\Repos\process\process\bin\Debug\process.pdb
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.csproj.AssemblyReference.cache
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.Form1.resources
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.Properties.Resources.resources
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.csproj.GenerateResource.cache
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.csproj.CoreCompileInputs.cache
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.exe
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.pdb
+C:\Users\влад\Source\Repos\process\process\obj\Debug\process.exe.config

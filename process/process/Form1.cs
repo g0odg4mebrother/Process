@@ -131,7 +131,7 @@ namespace process
                         processToKill.Kill();
 
                         MessageBox.Show($"Процесс {processToKill.ProcessName} завершён.");
-                        RefreshProcessList(); // Обновляем список процессов
+                        RefreshProcessList(); 
                     }
                     catch (Exception ex)
                     {
@@ -200,3 +200,4 @@ namespace process
     }
 
 }
+
